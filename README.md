@@ -20,6 +20,9 @@
 | `js/apps/kakao.js` | KakaoTalk（密碼畫面、聊天列表、聊天室） |
 | `js/automedia.js` | 依照檔名自動把圖片／影片／音樂放進遊戲（見下方「檔名規則」） |
 | `js/media.js` | `images/`、`audio/` 的檔案清單（**自動產生，不用手改**） |
+| `js/sort-data.js` | [SORT](https://1ndng.github.io/SORT/) 網頁整理的內容（**SORT 自動產生，不用手改**） |
+| `js/sort-merge.js` | 把 `sort-data.js` 併進遊戲資料（不改畫面） |
+| `js/desktop.js` | 電腦（滑鼠）：IG 輪播照片、精選可以按住左右拖曳、滾輪左右捲 |
 | `js/lang.js` | 繁體／简体切換 |
 | `js/vendor/opencc-t2cn.js` | 繁轉簡用的開源字典（opencc-js，MIT） |
 | `css/style.css` | 手機外框、首頁、論壇、Instagram 的樣式 |

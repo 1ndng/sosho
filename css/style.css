@@ -552,3 +552,9 @@ div.ig-frow-main { cursor: default; }
 .ig-privacy-note { margin: 10px 20px 0; font-size: 13px; color: #737373; line-height: 1.45; }
 /* 限時動態裡的「⋯」選單 */
 .ig-story .ig-sheet-wrap { z-index: 10; color: #000; }
+
+/* 電腦（滑鼠）：IG 輪播照片、精選可以按住左右拖曳、滾輪左右捲（js/desktop.js）；手機不受影響 */
+@media (hover: hover) and (pointer: fine) {
+  .ig-hl, .ig-car { cursor: grab; }
+  .dt-dragging, .dt-dragging * { cursor: grabbing !important; user-select: none; }
+}
