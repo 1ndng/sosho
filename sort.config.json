@@ -1,0 +1,11 @@
+{
+  "_說明": "SORT 編輯器讀這個檔案來認識這個遊戲（格式說明在 SORT 的 README）",
+  "id": "sosho",
+  "name": "SOSHO",
+  "pages": "https://1ndng.github.io/sosho/",
+  "apps": ["ig", "forum", "kakao"],
+  "css": ["css/style.css", "css/apps.css"],
+  "dataScripts": ["js/data.js"],
+  "images": { "dir": "images/", "prefix": "sort_" },
+  "hasFrom": false
+}
